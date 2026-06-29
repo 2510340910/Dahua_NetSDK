@@ -1,0 +1,17 @@
+package com.netsdk.lib.structure;
+import com.netsdk.lib.NetSDKLib;
+/**
+ * CLIENT_InsertMultiAccessPasswordComm接口输出参数
+*/
+public class NET_OUT_INSERT_MULTI_ACCESS_PASSWORD_COMM extends NetSDKLib.SdkStructure
+{
+    /**
+     * 此结构体大小,必须赋值
+    */
+    public int              dwSize;
+
+    public NET_OUT_INSERT_MULTI_ACCESS_PASSWORD_COMM() {
+        this.dwSize = this.size();
+    }
+}
+

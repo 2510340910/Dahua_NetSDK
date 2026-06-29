@@ -1,0 +1,52 @@
+# IDE - Eclipse
+.project
+.classpath
+.settings/
+
+# IDE - IntelliJ IDEA / VS Code
+.idea/
+.vscode/
+
+# Maven / Java build output
+target/
+*.class
+
+# Logs
+*.log
+logs/
+
+# Dahua SDK native libraries
+libs/win64/
+libs/win32/
+libs/linux64/
+libs/linux32/
+
+# Local jar dependencies, prefer Maven dependencies
+libs/*.jar
+
+# Official SDK documents
+doc/
+
+# Compressed packages
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Runtime / temp / cache
+tmp/
+temp/
+cache/
+
+# Local config / secrets
+.env
+*.local
+config.local.*
+application-local.*
+application-dev.yml
+application-prod.yml
+
+# OS files
+.DS_Store
+Thumbs.db
